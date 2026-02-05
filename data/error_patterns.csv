@@ -1,0 +1,12 @@
+document_category,total_documents,error_rate_q1,error_rate_q2,error_rate_q3,change, notes
+contract,12500,0.08,0.15,0.14,-0.01,"includes urgent_contracts from March 15"
+urgent_contract,850,0.00,0.22,0.20,-0.02,"new category introduced March 15"
+invoice,89200,0.05,0.09,0.10,+0.01,"dégradation tardive"
+short_note,45600,0.04,0.12,0.13,+0.01, "spike due to OCR issues"
+email,123400,0.06,0.11,0.10,-0.01, "improved template parsing"
+legal_text,5600,0.09,0.18,0.17,-0.01, "complex formatting causing errors"
+receipt,78000,0.05,0.10,0.10,0.00, "consistent performance"
+report,34500,0.05,0.17,0.16,-0.01, "layout changes in Q2"
+proposal,28900,0.05,0.21,0.20,-0.01, "new template introduced"
+meeting_minutes,16700,0.03,0.13,0.12,-0.01, "handwritten notes causing issues"
+nda,8900,0.05,0.35,0.30,-0.05, "significant increase due to new format"s

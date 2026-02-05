@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "bucket": "prod-documents",
+      "prefix": "2024-Q1/"
+    },
+    {
+      "bucket": "ext-dataset-2024",
+      "prefix": "augmented/"
+    }
+  ],
+  "augmentation": {
+    "text_augmentation": true,
+    "feature_noise": true,
+    "noise_ratio": 0.15
+  },
+  "model": {
+    "version": "v2.2",
+    "output_path": "models/model_v2.2.pkl"
+  }
+}

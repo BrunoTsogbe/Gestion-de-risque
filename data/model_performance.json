@@ -1,0 +1,82 @@
+{
+  "system_info": {
+    "environment": "production",
+    "region": "eu-west-1",
+    "last_maintenance": "2024-02-28",
+    "monitoring_tools": ["grafana", "prometheus", "datadog"]
+  },
+  "current_model": {
+    "version": "v2.2",
+    "training_date": "2024-03-19",
+    "training_duration": "1h15m",
+    "data_sources": [
+      "s3://prod-documents",
+      "s3://ext-dataset-2024"
+    ],
+    "class_performance": {
+      "invoice": {
+        "precision": 0.912,
+        "recall": 0.890,
+        "support": 45000,
+        "f1": 0.901
+      },
+      "contract": {
+        "precision": 0.723,
+        "recall": 0.680,
+        "support": 38000,
+        "f1": 0.701
+      },
+      "receipt": {
+        "precision": 0.801,
+        "recall": 0.820,
+        "support": 32000,
+        "f1": 0.810
+      },
+      "other": {
+        "precision": 0.845,
+        "recall": 0.830,
+        "support": 23000,
+        "f1": 0.837
+      }
+    },
+    "hyperparameters": {
+      "n_estimators": 200,
+      "max_depth": "None",
+      "min_samples_split": 2,
+      "criterion": "gini"
+    }
+  },
+  "comparison": {
+    "f1_delta": -0.076,
+    "worst_affected": "contract",
+    "data_distribution_shift": true,
+    "new_features_added": ["complexity_score", "semantic_variance"],
+    "threshold_breaches": [
+      {"metric": "inference_time", "threshold": 100, "actual": 118.5},
+      {"metric": "f1_score", "threshold": 0.90, "actual": 0.845}
+    ],
+    "gradual_deterioration_noted": true,
+    "pre_v2.2_decline_start": "2024-03-10",
+    "recovery_observed": "2024-03-27"
+  },
+  "drift_metrics": {
+    "psi_document_length": 0.42,
+    "psi_vocabulary_complexity": 0.18,
+    "psi_template_match": 0.67,
+    "drift_detected": true,
+    "drift_start_date": "2024-03-05",
+    "drift_date": "2024-03-20"
+  },
+  "anomalies": {
+    "data_quality_issues": [
+      "missing_labels: 0.05%",
+      "duplicate_texts: 1.2%",
+      "inconsistent_formatting: 3.8%"
+    ],
+    "training_warnings": [
+      "class_imbalance_detected",
+      "high_variance_in_augmented_samples",
+      "validation_score_below_threshold"
+    ]
+  }
+}

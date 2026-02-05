@@ -1,0 +1,9 @@
+timestamp,service,cpu_percent,memory_percent,latency_ms,requests_per_second,incident_notes
+2024-03-01 00:00,ml-api,45,62,45,1250,normal
+2024-03-08 00:00,ml-api,46,63,46,1280,normal
+2024-03-15 00:00,ml-api,47,65,47,1300,normal
+2024-03-18 00:00,ml-api,65,75,65,1400,nginx config update
+2024-03-20 00:00,ml-api,85,78,120,1320,config change + monitoring script bug
+2024-03-22 00:00,ml-api,87,80,125,1100,monitoring script fixed but high load persists
+2024-03-25 00:00,ml-api,86,79,122,1050,investigating
+

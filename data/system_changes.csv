@@ -1,0 +1,30 @@
+change_id,date,change_type,component,description,impact_level,responsible_team,status,notes
+CHG-2024-001,2024-01-08,infrastructure,networking,VPN migration from OpenVPN to WireGuard,medium,devops,completed,Performance improvement
+CHG-2024-002,2024-01-15,security,access_control,Intern access revoked (Alex Chen),low,security,completed,End of internship
+CHG-2024-003,2024-01-22,software,monitoring,Upgraded Elasticsearch 7.17 to 8.11,high,devops,completed,Breaking changes handled
+CHG-2024-004,2024-01-29,database,postgres,Increased connection pool from 100 to 200,low,platform,completed,Performance tuning
+CHG-2024-005,2024-02-05,infrastructure,container_runtime,Changed from Docker to containerd,medium,devops,completed,CNCF compliance
+CHG-2024-006,2024-02-12,security,authentication,Implemented MFA for admin accounts,high,security,completed,Security enhancement
+CHG-2024-007,2024-02-19,software,logging,Changed log format from JSON to structured text,low,platform,completed,Backward compatible
+CHG-2024-008,2024-02-26,data,pipeline,Added new data source: s3://ext-dataset-2024,medium,data_eng,completed,Model improvement project
+CHG-2024-009,2024-03-04,infrastructure,load_balancer,Replaced Nginx with Traefik,medium,devops,completed,Better Kubernetes integration
+CHG-2024-010,2024-03-11,software,dependencies,Updated pandas 1.5.3 to 1.6.0,low,data_sci,completed,Minor version update
+CHG-2024-011,2024-03-18,security,firewall,Implemented IP whitelisting for SSH,high,security,completed,Access restriction
+CHG-2024-012,2024-03-20,infrastructure,load_balancer,Updated Nginx configuration to handle increased traffic,medium,devops,completed,Temporary latency increase expected
+CHG-2024-013,2024-03-25,monitoring,alerting,Changed alert thresholds for response time,low,platform,completed,Reduced false positives
+CHG-2024-014,2024-04-01,infrastructure,storage,Increased S3 storage class from Standard to Intelligent-Tiering,low,devops,pending,Cost optimization
+CHG-2024-015,2024-03-08,software,api,Migrated from API v3 to v4,high,platform,completed,New authentication system
+CHG-2024-016,2024-02-15,data,schema,Updated document schema v1.3 to v2.0,medium,data_eng,completed,Added new fields
+CHG-2024-017,2024-01-12,code,augmentation,Modified text augmentation module,low,data_sci,completed,Intern project
+CHG-2024-018,2024-03-22,security,encryption,Enabled TLS 1.3 exclusively,high,security,completed,Security compliance
+CHG-2024-019,2024-02-28,infrastructure,backup,Changed backup frequency from daily to hourly,medium,devops,completed,RPO improvement
+CHG-2024-020,2024-03-07,monitoring,metrics,Added custom business metrics,low,platform,completed,Better observability
+CHG-2024-021,2024-01-19,software,framework,Upgraded TensorFlow 2.12 to 2.15,high,data_sci,completed,Performance improvements
+CHG-2024-022,2024-03-29,process,deployment,Changed deployment strategy from blue-green to canary,medium,devops,in_progress,Risk reduction
+CHG-2024-023,2024-02-09,data,quality,Implemented data validation rules,low,data_eng,completed,Data quality improvement
+CHG-2024-024,2024-03-14,security,audit,Conducted penetration test,high,security,completed,No critical issues found
+CHG-2024-025,2024-01-25,infrastructure,caching,Increased Redis cache size from 4GB to 8GB,low,platform,completed,Performance
+CHG-2024-026,2024-03-31,process,incident_response,Updated crisis management procedures,medium,security,pending,Regulatory requirement
+CHG-2024-027,2024-03-20,infrastructure,load_balancer,Updated Nginx configuration to handle increased traffic,medium,devops,completed,Temporary latency increase expected
+CHG-2024-028,2024-03-18,data,feature_store,Migrated from Hopsworks to Feast,high,data_eng,completed,Feature consistency verification required
+CHG-2024-029,2024-03-05,data,schema,Updated OCR output format (improved accuracy but changed text structure),high,data_eng,completed,May affect feature extraction

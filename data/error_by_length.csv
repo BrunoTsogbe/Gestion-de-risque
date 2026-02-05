@@ -1,0 +1,6 @@
+document_length_category,total_documents,error_rate_before,error_rate_after,change
+<1_page,34500,0.04,0.25,0.21
+1-5_pages,89200,0.05,0.09,0.04
+5-10_pages,45600,0.04,0.11,0.07
+10-20_pages,12300,0.05,0.13,0.08
+>20_pages,5600,0.09,0.18,0.09

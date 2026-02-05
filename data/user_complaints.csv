@@ -1,0 +1,14 @@
+incident_id,client_id,date,error_type,affected_documents,priority,department,resolution_time_hours,escalation_level,financial_impact_eur
+INC-8473,C-1123,2024-03-12,classification_error,18,P2,accounting,8.5,1,45000
+INC-8474,C-0987,2024-03-14,wrong_category,22,P2,legal,6.3,1,38000
+INC-8475,C-0456,2024-03-25,classification_error,45,P1,accounting,12.5,2,125000
+INC-8476,C-0789,2024-03-26,wrong_category,28,P1,legal,8.2,2,89500
+INC-8477,C-0123,2024-03-27,duplicate_processing,12,P2,operations,4.1,1,42300
+INC-8478,C-0890,2024-03-28,missing_document,27,P1,accounting,15.3,3,156200
+INC-8479,C-0345,2024-03-28,wrong_supplier_assignment,19,P2,procurement,6.7,1,67800
+INC-8480,C-0567,2024-03-29,delayed_processing,41,P3,operations,3.2,1,23100
+INC-8481,C-0234,2024-03-30,classification_failure,38,P1,accounting,18.4,3,134600
+INC-8482,C-0781,2024-03-30,data_loss,14,P0,it,24.7,4,201300
+INC-8483,C-0912,2024-03-31,format_error,22,P2,operations,5.8,1,45200
+INC-8484,C-1023,2024-04-01,timeout_error,31,P2,it,7.9,2,56100
+INC-8485,C-1145,2024-04-01,partial_processing,17,P3,operations,2.4,1,18900
